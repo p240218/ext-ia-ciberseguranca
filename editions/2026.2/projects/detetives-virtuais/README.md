@@ -304,7 +304,7 @@ Durante a segunda rodada de situações problema, avaliamos as novas respostas d
 
 Ao final da dinâmica, entregamos o formulário impresso para as professoras que estavam na sala avaliarem a dinâmica e um breve formulário de satisfação para as crianças, visando quantificar o impacto da atividade.
 
-As respostas para os formulários podem ser acessados em ** apresentar link ?** . De maneira geral, o feedback foi positivo: as crianças mencionaram que passaram a valorizar mais os seus dados e que se sentiam mais seguras depois da dinâmica; as professoras elogiaram o projeto mas mencionaram que, devido ao maior número de alunos, seria mais interessante aumentar o número de aplicadores ou reduzir o tamanho dos grupos para promover a participação das crianças.
+As respostas para os formulários podem ser acessados na pasta "formularios_feedback" nesta página do Github. De maneira geral, o feedback foi positivo: as crianças mencionaram que passaram a valorizar mais os seus dados e que se sentiam mais seguras depois da dinâmica; as professoras elogiaram o projeto mas mencionaram que, devido ao maior número de alunos, seria mais interessante aumentar o número de aplicadores ou reduzir o tamanho dos grupos para promover a participação das crianças.
 
 ## Análise Comparativa das Duas Aplicações
 
