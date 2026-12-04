@@ -49,7 +49,7 @@ O objetivo geral da atividade é ensinar as crianças a identificarem os padrõe
 
 ### Objetivos Específicos
 
-*1. Incentivar as crianças a sempre **recorrerem aos adultos** quando sentirem dúvida.
+* 1. Incentivar as crianças a sempre **recorrerem aos adultos** quando sentirem dúvida.
 
 *2. Fazer com que as crianças **valorizem as suas informações pessoais** e priorizem a sua privacidade.
 
