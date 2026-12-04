@@ -138,9 +138,7 @@ Além disso, durante a aplicação, seria interessante que todos os grupos tives
 | Cenário 22 | **Download de arquivos piratas (mods) e malware:** Riscos de baixar programas não oficiais que prometem vantagens gratuitas e pedem para desativar o antivírus. |
 | Cenário 23 | **Segurança em trocas virtuais e golpes fora da plataforma:** Perigos de negociar itens de jogos fora dos sistemas oficiais de troca, mesmo com perfis bem avaliados. |
 
-As situações problemas utilizadas em ambas as aplicações podem ser encontradas em:
-
-[https://github.com/teaching-FEEC/ext-ia-ciberseguranca/tree/1b142b1cc214788e6353e83c9e9fc9f6c35059ec/editions/2026.2/projects/detetives-virtuais/Imagens]
+As situações problemas utilizadas em ambas as aplicações podem ser encontradas na pasta "imagens" desta página do Github.
 
 ### Recursos para a Aplicação
   
