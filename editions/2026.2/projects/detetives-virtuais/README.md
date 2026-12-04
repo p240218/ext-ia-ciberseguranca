@@ -17,13 +17,12 @@ Nesse sentido, apresentaremos situações problema, como prints de um site com p
 
 A oficina ocorre como uma dinâmica de grupo, em que as crianças têm que decidir juntas qual abordagem é a correta. Ela é dividida em 2 partes, na primeira, observa-se a dinâmica de cada grupo e as respostas serão dadas sem uma discussão muito aprofundada. Em seguida, haverá uma discussão coletiva sobre os riscos e padrões observados pelo público, também serão apresentadas novas situações problema para avaliar como a discussão impactou a conduta e o raciocínio das crianças.
 
-
 ## Problema e Contexto
 
 A maior parte das crianças brasileiras inicia prematuramente o uso de redes sociais entre 8 e 11 anos [1], [2] e [3]. Apesar de não terem maturidade para navegar com responsabilidade no meio digital, nessa idade elas, geralmente, já são alfabetizadas, portanto, conseguem interagir com outros usuários, além de serem capazes de executar atividades motoras mais sofisticadas, o que pode ser explorado por malfeitores. Essas características tornam a criança um agente não experiente nos meios digitais, sendo vulnerável ao uso inseguro da internet. Além disso, é importante ressaltar que muitas dessas crianças fazem o uso não supervisionado e que crianças cada vez mais jovens fazem uso intensivo do celular [2]. Dessa forma, fenômenos como as “crianças de ipad”, que precisam sempre de um estímulo virtual como jogos ou vídeos para conseguirem se comportar, estão se tornando mais comuns. Por outro lado, infelizmente, esse comportamento por vezes é um reflexo dos hábitos dos próprios pais, ou pelo menos é incentivado pelos responsáveis, que permitem o uso desregrado dessas tecnologias. Por isso, acreditamos que é necessário conscientizar as próprias crianças acerca dos riscos do mundo virtual.
 
 Com base na introdução apresentada, identificamos que o tema impacta diretamente a segurança das futuras gerações, que têm que se conscientizar cada vez mais cedo, tendo, assim, alta relevância social. Consequentemente, a chance de trabalhá-lo como uma extensão à universidade é uma oportunidade de impactar positivamente a sociedade diretamente.
-
+ 
 ## Público
 
 O público alvo definido pelo grupo é composto por crianças entre 8 e 11 anos de idade e foi escolhido dado a urgência do tema e por acreditarmos que uma abordagem mais lúdica, indicada para esse público, é compatível com o perfil do grupo.
@@ -32,7 +31,7 @@ Após uma análise dos dados fornecidos por [1] e [3] e pela experiência partic
 
 * O uso frequente de redes sociais já faz parte da realidade delas [2] e [3].
 * Crianças da faixa etária escolhida acessam mais o Youtube e video jogos [3].
-*O uso de internet ocorre majoritariamente pelo celular [3], mas o contato também é intenso por meio de vídeo-games (Xbox, Playstation, Nintendo Switch)
+*O uso de internet ocorre majoritariamente pelo celular [3], mas o contato também é intenso por meio de vídeo-games (Xbox, Playstation, Nintendo Switch).
 * Frequentemente são incentivadas a utilizarem a internet como meio de distração.
 * Respondem bem a abordagens lúdicas, pois possuem bastante energia e precisam participar ativamente para conseguirem manter o foco.
 * Precisam sempre de supervisão.
@@ -95,7 +94,7 @@ Por fim, priorizando o foco no engajamento das crianças, cada um dos aplicadore
 **Duração total estimada:** 45 - 50 minutos (duração aproximada de uma aula).
 
 ## Materiais e Recursos
-
+  
 ### Situações Problema
  
 As situações problema são apresentadas como questões objetivas que consistem em:
@@ -107,7 +106,6 @@ As situações problema são apresentadas como questões objetivas que consistem
 Durante as atividades relatadas neste documento, os aplicadores entregavam a situação problema para as crianças lerem e pediam para elas pensarem e decidirem juntas qual era a resposta correta. Em seguida, o aplicador perguntava qual era a resposta escolhida pelo grupo e perguntava sobre o raciocínio empregado pelas crianças, perguntava o que as fez eliminar outras oportunidades e fazia perguntas complementares como: Algum de vocês já passou por essa situação? Em geral, esse processo dura cerca de 2 a 3 minutos.
 
 Além disso, durante a aplicação, seria interessante que todos os grupos tivessem contato com pelo menos metade das situações problema, já que os tópicos abordados por cada pergunta são diferentes, como pode ser consultado na tabela abaixo.
-
 
 | Situação  | Tema abordado |
 | --- | --- |
@@ -163,7 +161,7 @@ A fim de verificar o cumprimento desses objetivos, a ideia do grupo foi avaliar 
 
 * **2º avaliação**: Após a primeira rodada de situações problema, registra-se os principais tópicos discutidos em cada grupo. Em seguida ocorre uma discussão com todos os grupos sobre os pontos em comum que eles identificaram nas situações, incentivando a formação de senso crítico. As situações têm em comum o risco associado ao compartilhamento indevido ou furto de informações pessoais. Além disso, caso algum integrante do grupo identifique pontos críticos ou comentários relevantes feitos pelas crianças, esse é o momento de levar tais assuntos para discussão geral para reflexão.
 
-* **3º avaliação**: Durante a segunda rodada, avaliamos as novas respostas das crianças, com foco em identificar mudanças na percepção dos riscos associados a cada problema. Queremos que as justificativas passem a ser apoiadas em argumentos que identifiquem o risco de cada situação e não apenas em proibições impostas pelos pais, o que indicaria um sucesso da discussão na etapa anterior. Além disso, ao final da dinâmica, entregaremos o formulário impresso para as professoras que estiverem na sala avaliarem a dinâmica e um breve formulário de satisfação para as crianças, visando quantificar o impacto da atividade. Os formulário podem ser acessados em **LINK FORMULÁRIO**.
+* **3º avaliação**: Durante a segunda rodada, avaliamos as novas respostas das crianças, com foco em identificar mudanças na percepção dos riscos associados a cada problema. Queremos que as justificativas passem a ser apoiadas em argumentos que identifiquem o risco de cada situação e não apenas em proibições impostas pelos pais, o que indicaria um sucesso da discussão na etapa anterior. Além disso, ao final da dinâmica, entregaremos o formulário impresso para as professoras que estiverem na sala avaliarem a dinâmica e um breve formulário de satisfação para as crianças, visando quantificar o impacto da atividade. Os formulários podem ser acessados no anexo do Github.
 
 ### Indicadores de Sucesso
 
@@ -263,7 +261,7 @@ Em sequência, anunciamos que estávamos em busca de novos detetives virtuais e 
 Para a segunda aplicação, preparamos 10 novas situações problema um pouco mais sutis e desafiadoras, já que identificamos que os problemas da primeira aplicação se mostraram relativamente fáceis. Nesse sentido, verificamos uma maior incidência de respostas erradas, principalmente na primeira rodada de situações problemas e os erros ocorriam justamente com novas situações problema, o que consideramos algo positivo já que nos permitiu identificar lacunas no entendimento das crianças.
 
 Além disso, verificamos que, após a conversa sobre a importância dos dados pessoais, as crianças souberam justificar melhor os riscos associados a cada tipo de problema. Nesta aplicação, também entregamos um formulário para as crianças relatarem como se sentiram ao participarem da dinâmica, se achavam que tinham aprendido algo novo e se tinham gostado do projeto. Esse formulário foi entregue ao final da apresentação antes da entrega dos brindes.
-
+ 
 ### Caracterização dos participantes da segunda aplicação
 
 Quando conversamos com as diretoras dos colégios Anglo de Mogi Guaçu e de Itapira,nos foi informado que as crianças do 4⁰ ano tinham idade de 9 e 10 anos e do 5⁰ ano de 10 a 11 anos.
@@ -293,18 +291,15 @@ Quando fizemos algumas perguntas diagnósticas sobre o conhecimento e uso de int
 Após a primeira rodada de situações problema, discutimos com todos os grupos sobre os pontos em comum que eles identificaram nas situações, enfatizando o risco associado ao compartilhamento indevido ou furto de informações pessoais. Também registramos os principais tópicos discutidos em cada grupo para cada situação problema. Os tópicos de destaque foram:
 
 * Cuidados sobre o compartilhamento de fotos de cartão de crédito ou dados bancários mesmo quando quem pede acesso a essas informações é um familiar.
-
 * Riscos relacionados a amizades virtuais em jogos digitais .
-
 * Atenção ao divulgar imagens pessoais ou informações sobre a rotina em redes sociais.
-
 * Aumento de casos de clonagens de perfis em redes sociais.
 
 Durante a segunda rodada de situações problema, avaliamos as novas respostas das crianças, com foco em identificar mudanças na percepção dos riscos associados a cada problema. As justificativas passaram a ser apoiadas em argumentos e não apenas em proibições impostas pelos pais, o que indicou um sucesso da etapa anterior, onde discutimos sobre cibersegurança.
 
 Ao final da dinâmica, entregamos o formulário impresso para as professoras que estavam na sala avaliarem a dinâmica e um breve formulário de satisfação para as crianças, visando quantificar o impacto da atividade.
 
-As respostas para os formulários podem ser acessados na pasta "formularios_feedback" nesta página do Github. De maneira geral, o feedback foi positivo: as crianças mencionaram que passaram a valorizar mais os seus dados e que se sentiam mais seguras depois da dinâmica; as professoras elogiaram o projeto mas mencionaram que, devido ao maior número de alunos, seria mais interessante aumentar o número de aplicadores ou reduzir o tamanho dos grupos para promover a participação das crianças.
+As respostas para os formulários podem ser acessados na pasta “formularios_feedback” nesta página do Github . De maneira geral, o feedback foi positivo: as crianças mencionaram que passaram a valorizar mais os seus dados e que se sentiam mais seguras depois da dinâmica; as professoras elogiaram o projeto mas mencionaram que, devido ao maior número de alunos, seria mais interessante aumentar o número de aplicadores ou reduzir o tamanho dos grupos para promover a participação das crianças.
 
 ## Análise Comparativa das Duas Aplicações
 
@@ -325,17 +320,11 @@ Ao longo das duas aplicações, a oficina atendeu 70 crianças de 9 a 11 anos (2
 Em relação aos objetivos específicos definidos no projeto, os principais resultados foram:
 
 * Recorrer a adultos em caso de dúvida: em ambas as aplicações, todos os grupos responderam corretamente aos cenários cuja solução envolvia consultar um adulto. Na primeira aplicação, as crianças passaram a verbalizar com mais frequência essa necessidade após a discussão coletiva.
-
 * Valorização das informações pessoais: as crianças identificaram, durante as discussões, que os cenários tinham em comum o risco de compartilhamento indevido ou furto de dados. Na segunda rodada, as justificativas passaram a usar expressões como "proteger informações pessoais" e "não sabemos o que essa pessoa quer com os meus dados", em vez de se apoiarem apenas em "meus pais disseram que é errado". No formulário da segunda aplicação, as crianças relataram valorizar mais os próprios dados e sentir-se mais seguras.
-
 * Identificação de temas de risco por palavras-chave: as crianças associaram termos como senha, grátis, limitado, conta e bloqueio a situações de urgência ou atenção, que costumam ser exploradas por golpistas.
-
 * Desconfiança do conteúdo: os grupos mostraram senso crítico em relação a golpes de forma geral, e os tópicos que mais geraram debate foram o compartilhamento de dados bancários mesmo quando solicitado por familiares, as amizades virtuais em jogos, a exposição de imagens e da rotina nas redes e a clonagem de perfis.
-
 * Validação do perfil do público: o perfil formulado na seção Público mostrou-se compatível com a realidade. Em Itapira, todas as crianças possuíam celular próprio e usavam a internet diariamente, e mais da metade jogava online e consumia vídeos no YouTube e no TikTok. Todas as crianças, e também as professoras, relataram ter vivenciado ou ter contato próximo com alguém vítima de golpes digitais, o que reforça a relevância do tema.
-
 * Hipóteses do grupo: a primeira hipótese (as crianças conseguem alterar seu raciocínio após serem instruídas?) encontrou respaldo na melhora da qualidade das justificativas entre as duas rodadas. A segunda (as crianças identificam situações de risco, e isso depende do contexto da atividade?) foi parcialmente respondida, pois na primeira aplicação todos os cenários foram acertados, mas na segunda, com situações mais sutis, houve em média 2 respostas erradas por grupo, concentradas na primeira rodada. Isso indica que a capacidade de identificação depende da sutileza do cenário.
-
 * Feedback de professoras e crianças: na primeira aplicação, todas as professoras avaliaram a dinâmica com nota máxima, destacando a relevância do tema e o interesse despertado pela abordagem lúdica. Na segunda, o retorno também foi positivo, e alguns alunos registraram, nos comentários opcionais, que gostaram da atividade e que ela os ajudaria a se proteger.
 
 Para além dos objetivos descritos inicialmente, o momento de compartilhamento de vivências com as crianças foi enriquecedor, pois, por serem de uma faixa etária muito diferente da nossa e por terem esse contato desde de muito pequenas com redes sociais e jogos online, a realidade é diferente, o que, consequentemente, significa que os desafios e riscos também são. Dessa forma, pelos relatos e formas de interpretar os cenários e riscos, é possível ter uma ideia sobre essa realidade diferente, que às vezes pensamos que nem existe de verdade. Por exemplo, o fato de aceitarem logar na sua conta no dispositivo do colega e deixar ele usar talvez seja algo impensável para uma faixa etária maior, mas esteve presente em ambas as dinâmicas como algo aceitável. Portanto, mesmo que o objetivo das atividades realizadas pelo grupo não fossem salvar o Mundo de todos os problemas com apenas duas aplicações, ter essas percepções é fundamental, por exemplo, para adaptar ações futuras, seja na vida profissional ou pessoal, baseado em uma vivência real e não em uma percepção que nasceu no plano das ideias e nunca foi posta em prática.
@@ -348,20 +337,23 @@ Resumindo esta seção, os resultados indicam que a abordagem lúdica da oficina
 
 ## Continuidade e Possibilidades de Evolução
 
-Pensando na continuidade do projeto descrito neste documento, levantamos os seguintes pontos:
+Pensando na continuidade do projeto descrito neste documento consideramos que o  formato de aplicação de situações problema mostrou-se efetivo, pois possibilitou a abordagem de vários temas relacionados à cibersegurança. Ao mesmo tempo, o modelo de interação por questões incentivava a participação do público atendido e também permite flexibilidade de horário, já que pode-se limitar a quantidade de cenários apresentados. 
 
-* O que deve ser preservado: o formato de aplicação de situações problema mostrou-se efetivo, pois possibilitou a abordagem de vários temas relacionados à cibersegurança, ao mesmo tempo que incentivava a participação do público atendido e também permitia flexibilidade de horário, já que pode-se limitar a quantidade de cenários apresentados.
+A seguir indicamos as principais dificuldades e pontos de melhoria a respeito do projeto.
 
-* O que deve ser  adaptado: a partir das experiências relatadas, percebemos que o público alvo já fazia uso intensivo do celular desde mais novos. Portanto, consideramos que seria interessante adaptar a dinâmica para um público mais jovem. Além disso, a atividade pode ser adaptada para aplicações em grupos mais numerosos, já que o projeto aqui apresentado tem a limitação de precisar de pelo menos um aplicador para cada grupo de 4 alunos.
-
-* O que pode ser melhorado: os métodos de avaliação desenvolvidos podem ser aprimorados a fim de permitirem uma análise quantitativa mais apurada do cumprimento dos objetivos previstos.
+| Dificuldade identificada | Melhoria futura sugerida | Prioridade/condição necessária |  Como verificar se funcionou |
+| --- | --- | --- | --- |
+| Dificuldade de lidar com turmas com mais de 30 crianças | Desenvolver dinâmicas para grupos maiores, como abordagens de estilo Kahoot. | Necessita de um público maior para ser testada. | Comparar com segunda aplicação. | 
+| Crianças reconhecem facilmente os riscos apresentados. | Adaptar os problemas à realidade do público. | Testar com outras crianças os cenários para validar e verificar os reais riscos.  | Avaliar a dificuldade do público para responder .| 
+| Abordagem tardia:  o público  contemplado já fazia uso intensivo de internet  desde mais jovens.| Adaptar a atividade para crianças mais jovens. | É necessário conseguir agendar aplicações para crianças mais jovens.| Comparar o nível de exposição e conhecimento sobre cibersegurança das crianças mais jovens com o das crianças já contempladas pela atividade. | 
+| Validar a disseminação dos conteúdos abordados| Desenvolver um questionário para os responsáveis ou algo do tipo para que possam discutir sobre o tema em casa | Engajamento dos responsáveis | Respostas do formulário | 
 
 ## Referências
 
 1. **NÚCLEO DE INFORMAÇÃO E COORDENAÇÃO DO PONTO BR.** Pesquisa sobre o uso da Internet por crianças e adolescentes no Brasil: TIC Kids Online Brasil 2025. 1. ed. São Paulo, SP: Comitê Gestor da Internet no Brasil, 2026. Disponível em: [https://cetic.br/media/docs/publicacoes/2/pt-br/20260317181039/tic_kids_online_2025_livro_eletronico.pdf.pdf](https://cetic.br/media/docs/publicacoes/2/pt-br/20260317181039/tic_kids_online_2025_livro_eletronico.pdf.pdf?utm_source=chatgpt.com). Acesso em: 5 set. 2026.
 
 2. **G1**. 83% das crianças e adolescentes que usam internet no Brasil têm contas em redes sociais, diz pesquisa. Disponível em: https://g1.globo.com/tecnologia/noticia/2024/10/23/83percent-das-criancas-e-adolescentes-que-usam-internet-no-brasil-tem-contas-em-redes-sociais-diz-pesquisa.ghtml. Acesso em: 9 set. 2026.
-
+  
 3. **Portal GOV.** Pesquisas e outros números. Disponível em: https://www.gov.br/secom/pt-br/assuntos/uso-de-telas-por-criancas-e-adolescentes/guia/recursos-extras/pesquisas-e-outros-numeros. Acesso em: 9 set. 2026.
 
 4. **CYBERSECURITY AND NETWORK SAFETY PROGRAM (CSNP).** Digital Detective Mysteries. [S. l.]: CSNP, [s. d.]. Disponível em: https://csnp.org/resources/kids/digital-detective-mysteries/. Acesso em: 9 set. 2026.
